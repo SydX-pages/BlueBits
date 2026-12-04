@@ -1,6 +1,6 @@
 # About
 
-- BlueBits，[Sydwen X](https://www.sydx.dpdns.org/2025/09/26/Welcome/)的个人博客
+- BlueBits，[Sydwen X](https://www.sydx.net/about/)的个人博客
 - 查看此博客的[github仓库](https://github.com/SydX-pages/BlueBits)
 
 # Why "BlueBits"
@@ -11,5 +11,4 @@
 
 ---
 
-- 基于[Hexo](https://hexo.io/)框架
-- 基于[Hingle](https://github.com/Dreamer-Paul/Hingle)主题
+- 基于[Sympo](https://github.com/SydX-pages/sympo)框架
