@@ -1,0 +1,32 @@
+{
+  "template": "@sydx/sympo",
+  "version": "1.1.0",
+  "manifest": {
+    "src/about.md": "b90f0cf559a1782673c6bd31bfa6e4d2bef65d8f06651b98b39976a6888704e7",
+    "src/components/Footer.astro": "a87f943332a6e517384120d763e38aa9c4c280743211a7e91956ed83293a3220",
+    "src/components/Header.astro": "2795adf65d26b60ac6e93de962e798ceff502dbef4fdc189a29e9ac3e69ab77f",
+    "src/components/LinksBar.astro": "e17d6a311e1ef1e0cc2981b668a559645b89b5c5f47a20ae063cbff87555ea44",
+    "src/components/Post.astro": "77a187ea02d4cc693bc3aa21db3266c48206ebee9bcc451bafd1b93d5d6f28b4",
+    "src/components/PostCards.astro": "84faf6aa8cd2d5543f851e224300099c0ec3da0b4b7670310c20621c46676911",
+    "src/components/Posts.jsx": "d91ec975c673a9eb61638146616f10680e5446ab3f54962961bd1be211cb3d7b",
+    "src/components/TagBar.astro": "9309f0c64a8aca7f7efa8e42a28ca92cb847c34949029a3a19134eda702b5a29",
+    "src/content.config.ts": "62188d9222d60876d468ec4add7e4791de936c895399ab4f8747a6de48078728",
+    "src/layouts/Article.astro": "9411e2bb4e8d4730a72bbf5afa531e0c4ad93dd694aa1b68f40b978e923fc0c6",
+    "src/layouts/Base.astro": "f259e109bbce0fc29a7382b0d5468581235ba9cf676f322a7c536705915c99ea",
+    "src/pages/404.astro": "efb78f4060f6bd74c330f6f66eab79c6d6b8e7c813cfa3a548de9bd04fd5d826",
+    "src/pages/about.astro": "e6bac047b5e4233fd2e88ad29fcd0190883d7a942f68609ad2739807ed0ed667",
+    "src/pages/category/[category].astro": "de9e64b476253df401a6d3f63f509351367dcbe13a47faf5fa197f932e4cc696",
+    "src/pages/category/index.astro": "f6b940b2906909c9b27ff1bb23bbbe7fa4abf438f31767e76b78ef0a11c898f6",
+    "src/pages/index.astro": "a2970ab47d6928ec37c58919ad7591a6952cb77d694f3ec02468dbef34dd13bb",
+    "src/pages/posts/[...slug].astro": "578f4f2c4ea433c3774faf89553742d7ff96c3db6ef743338e42b9058677865e",
+    "src/pages/posts/index.astro": "a60ca666d54ff6b1fdccfa7d84a3c94515d168adac8e2cb12ed202041cd5b010",
+    "src/pages/tags/[tag].astro": "03d92eabd5d60f707bc015269758a206c9ba1272de108b89d67382bffbcdc318",
+    "src/pages/tags/index.astro": "35836c43533bc6a3049fa49c3f785497ee36550795157ba171c8b8b7a67aad63",
+    "src/styles/github-markdown.css": "c9b11b3e0b05332e634f8425643a78f7eae5030ec21771c3fae52224ab71a638",
+    "src/styles/global.css": "449b68b1efab810772f1f28ebbc24cab7395d96a8da32152096ae52b395b77b7",
+    "src/styles/post-cards.css": "e0600c9442298a7dfb6297f93614227b70f90f449e9fc83a0e1df11435a0d23e",
+    "src/styles/posts.css": "28942fdcf41f2d6ceaef8c7cb8a418f9c7d6268f95b4166854fee270f5744df2",
+    "astro.config.mjs": "7e1a95c4744ed5be778aab4d82f7c5c163a9962a2f715e859e6cbe11e6ed156a",
+    "tsconfig.json": "b0ff95ab1591266adc86206602cda91ec2defc1775fed176ec9b66fde640ec7e"
+  }
+}

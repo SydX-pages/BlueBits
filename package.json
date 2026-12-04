@@ -1,0 +1,27 @@
+{
+  "name": "bluebits",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "@astrojs/preact": "^6.0.4",
+    "astro": "^7.2.6",
+    "preact": "^10.29.8",
+    "yaml": "^2.9.0"
+  },
+  "devDependencies": {
+    "prettier-plugin-astro": "^0.14.1"
+  },
+  "allowScripts": {
+    "esbuild": true
+  }
+}
